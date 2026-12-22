@@ -11,6 +11,15 @@
 
 [Live register](data/register.csv) · [Supplier register](data/suppliers.csv) · [Source catalogue](data/sources.csv) · [Methodology](METHODOLOGY.md) · [Change log](CHANGELOG.md)
 
+## One Take No Brakes — video reports
+
+| Episode | Reporting coverage | Watch | Research briefing |
+|---|---|---|---|
+| **Episode 2 — 22 December** | Changes 18–22 December, plus earlier missed disclosures | [Watch Episode 2 on YouTube](https://youtu.be/7eCKjtHgMKA) | [Full 22 December report](updates/2026-12-22.md) |
+| **Episode 1 — 17 December** | Historical baseline, 1–17 December | [Watch the original on YouTube](https://youtu.be/NLO-Do3DJrk) | [Full 17 December baseline](updates/2026-12-17-baseline.md) |
+
+The musical reports are companion summaries of the research, not authoritative sources or independent breach counts. Refer to the dated briefings and structured source catalogue for evidence and qualifications.
+
 ## Status legend
 
 | Status | Meaning | Record rows |
@@ -47,12 +56,14 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 
 <!-- INSERT NEWER JOURNAL ENTRIES ABOVE THIS LINE -->
 
-| Date | Window | Highlights | Full briefing |
-|---|---|---|---|
-| 22 Dec 2026 | 18–22 Dec + earlier missed disclosures | High threat level; identity supply chain; additional retail notices | [22 December](updates/2026-12-22.md) |
-| 17 Dec 2026 | 1–17 Dec | Historical caption baseline | [17 December](updates/2026-12-17-baseline.md) |
+| Date | Window | Highlights | Full briefing | Video |
+|---|---|---|---|---|
+| 22 Dec 2026 | 18–22 Dec + earlier missed disclosures | High threat level; identity supply chain; additional retail notices | [22 December](updates/2026-12-22.md) | [Episode 2](https://youtu.be/7eCKjtHgMKA) |
+| 17 Dec 2026 | 1–17 Dec | Historical caption baseline | [17 December](updates/2026-12-17-baseline.md) | [Original](https://youtu.be/NLO-Do3DJrk) |
 
 ## 22 December 2026 — Reporting Window: 18–22 December 2026
+
+**Companion video:** [One Take No Brakes Episode 2 — 18–22 December Australia Cyber Report](https://youtu.be/7eCKjtHgMKA). Changes only; unchanged historical entries are not repeated.
 
 - [CI-ISAC High threat posture](https://ci-isac.org.au/resources-posts/ci-isac-raises-cyber-threat-level-from-elevated-to-high): response capacity is under pressure; prepare containment during holiday staffing.
 - [Dicker Data](https://www.dickerdata.com.au/blog/cyber-security-incident-update): 57 partner-managed tenancies targeted across 48 partners; several accessed. Data theft not established.
@@ -144,6 +155,8 @@ R&F Property Australia — reported INC Ransom allegation; not independently con
 **Read the full 22 December briefing → [updates/2026-12-22.md](updates/2026-12-22.md)**
 
 ## 17 December 2026 — Initial Baseline (1–17 December 2026)
+
+**Companion video:** [Original One Take No Brakes — 17 December Australia Cyber Report](https://youtu.be/NLO-Do3DJrk).
 
 Reconstructed directly from the corrected 17 December briefing captions, with abbreviations expanded and spelling normalised. This preserves point-in-time historical coverage as at 17 December; later updates appear in the current register and 22 December briefing. Nala, Crop Shop Boutique, Oboz and certain group operating brands were historical mentions, not independently verified data breaches.
 
