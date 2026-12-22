@@ -3,7 +3,7 @@
 > [!IMPORTANT]
 > **Repository:** summerheidi/AU-cyber-dec-2026  
 > **Scope:** Publicly disclosed cyber incidents, third-party supply-chain exposures and defensive operational disruptions affecting Australian organisations in December 2026, including explicitly labelled earlier material developments.  
-> **Last updated:** 22 December 2026 (AEDT), post-video evidence review. Original morning reporting snapshot retained in episode and dated briefing; see the [post-video delta](updates/2026-12-22-post-video.md).  
+> **Last updated:** 22 December 2026 (AEDT), afternoon source reconciliation. Original morning reporting snapshot retained in episode and dated briefing; see the [post-video delta](updates/2026-12-22-post-video.md).  
 > **National posture:** CI-ISAC raised its community threat level from Elevated to High on 18 December. National Cabinet met on 22 December; ASD reported 1,089 incident reports for 1 July–21 December 2026 versus 639 over the same 2025 period ([report](https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns)). These are reports to ASD, not this register's incident count.
 
 > [!WARNING]
@@ -24,9 +24,9 @@ The musical reports are companion summaries of the research, not authoritative s
 
 | Status | Meaning | Record rows |
 |---|---|---:|
-| 🔴 Confirmed data exposure | Information accessed or identified as exposed; not necessarily exfiltrated | 111 |
-| 🟠 Confirmed incident — data unconfirmed, potential or denied | Acknowledged incident, no confirmed data exposure in the stated scope | 39 |
-| 🟡 Unverified report / criminal claim | No established compromise | 151 |
+| 🔴 Confirmed data exposure | Information accessed or identified as exposed; not necessarily exfiltrated | 127 |
+| 🟠 Confirmed incident — data unconfirmed, potential or denied | Acknowledged incident, no confirmed data exposure in the stated scope | 42 |
+| 🟡 Unverified report / criminal claim | No established compromise | 133 |
 | 🔵 Precautionary shutdown / operational disruption | No established breach of named entity | 27 |
 
 ## Current Situation Snapshot
@@ -43,7 +43,7 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 | Redcat | 1 | 0 (0 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Hospitality loyalty |
 | Dicker Data | 1 | 0 (0 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Cloud partner administration |
 | Golf Australia / GA CONNECT | 1 | 8 (1 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Handicap and club platform |
-| accesso | Not resolved | 1 (0 confirmed incident/exposure) | Unverified report | Ticketing |
+| accesso | 1 | 2 (1 confirmed incident/exposure) | Confirmed exposure (downstream reporting) | Ticketing |
 | Campaign Monitor | 1 | 1 (1 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Email marketing |
 | Funraisin / Made With Ed | Not resolved | 2 (2 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Charity fundraising technology |
 | InfoDynamics | Not resolved | 0 (0 confirmed incident/exposure) | Unverified report | Energy technology |
@@ -53,6 +53,8 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 | 1Bill | 1 | 1 (1 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Energy / billing |
 
 ## Research journal
+
+**22 December — afternoon verification:** [Current source reconciliation](updates/2026-12-22-afternoon.md). Live CSV supersedes earlier narrative classifications; historical episode snapshots are preserved. Twenty existing records reviewed and one additional Bunnings system incident recorded (same root cause).
 
 **Post-video update — 22 December:** [Evidence and changes](updates/2026-12-22-post-video.md) · [Sanitised customer-notice evidence](evidence/2026-12-22-customer-notices.md). The published Episode 2 remains the earlier snapshot; later evidence is recorded separately.
 
