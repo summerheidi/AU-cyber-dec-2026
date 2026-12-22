@@ -1,5 +1,12 @@
 # Change log
 
+## 2026-12-22 — Post-video evidence and source refresh
+
+- Added sanitised evidence notes for two restricted customer-notice screenshots, with file hashes; originals not published. Popcultcha upgraded; Beserk upgraded and removed from Yotpo cluster.
+- Added JB Hi-Fi/Bazaarvoice, State Trustees Victoria and Marine and Safety Tasmania. Upgraded Tasmanian Treasury and Natural Resources and Environment precautionary shutdowns; strengthened Kmart and Australia Post source records. PetPost remains unverified.
+- Added National Cabinet outcome, updated row and supplier counts, and linked post-video delta on README. Original video/earlier briefing retained as a snapshot.
+- Completed cross-linking of original and sequel video publication metadata in dated briefings: [Episode 1](https://youtu.be/NLO-Do3DJrk), [Episode 2](https://youtu.be/7eCKjtHgMKA).
+
 ## 2026-12-22 — Initial public repository and reconciliation
 
 - Reconstructed the 17 December caption baseline without retrospectively changing its historical tiers.

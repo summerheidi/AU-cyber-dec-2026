@@ -28,7 +28,7 @@ Source hierarchy: organisation/customer notices and official filings; government
 
 ## Source tiers
 
-- `primary_notice`: originating organisation notice.
+- `primary_notice`: originating organisation notice, including a derivative screenshot reviewed privately when explicitly labelled. For restricted evidence, the public source URL may point to a sanitised repository evidence summary; this is not independent authentication of the original email.
 - `asx_filing`: exchange filing.
 - `government_regulator`: government/regulatory statement.
 - `media_quoting_customer_notice`: attributable reporting of a customer notice.

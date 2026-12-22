@@ -3,8 +3,8 @@
 > [!IMPORTANT]
 > **Repository:** summerheidi/AU-cyber-dec-2026  
 > **Scope:** Publicly disclosed cyber incidents, third-party supply-chain exposures and defensive operational disruptions affecting Australian organisations in December 2026, including explicitly labelled earlier material developments.  
-> **Last updated:** 22 December 2026, source review commenced by 11:01 am AEDT; no earlier retrospective freeze time asserted.  
-> **National posture:** CI-ISAC raised its community threat level from Elevated to High on 18 December. National Cabinet coordination was announced for the week of 21 December; outcome not yet established in this review.
+> **Last updated:** 22 December 2026 (AEDT), post-video evidence review. Original morning reporting snapshot retained in episode and dated briefing; see the [post-video delta](updates/2026-12-22-post-video.md).  
+> **National posture:** CI-ISAC raised its community threat level from Elevated to High on 18 December. National Cabinet met on 22 December; ASD reported 1,089 incident reports for 1 July–21 December 2026 versus 639 over the same 2025 period ([report](https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns)). These are reports to ASD, not this register's incident count.
 
 > [!WARNING]
 > Independent OSINT compilation of organisation notices, ASX filings, government statements and attributable media reporting. Inclusion is not a finding of fault or wrongdoing. **Confirmed incidents do not establish confirmed data theft; precautionary shutdowns are not confirmed breaches.** This initial public register includes historical and unverified research leads, explicitly marked. Many historical records still await individual primary-source linkage. Do not use the number of rows as a breach count.
@@ -24,10 +24,10 @@ The musical reports are companion summaries of the research, not authoritative s
 
 | Status | Meaning | Record rows |
 |---|---|---:|
-| 🔴 Confirmed data exposure | Information accessed or identified as exposed; not necessarily exfiltrated | 107 |
+| 🔴 Confirmed data exposure | Information accessed or identified as exposed; not necessarily exfiltrated | 111 |
 | 🟠 Confirmed incident — data unconfirmed, potential or denied | Acknowledged incident, no confirmed data exposure in the stated scope | 39 |
-| 🟡 Unverified report / criminal claim | No established compromise | 155 |
-| 🔵 Precautionary shutdown / operational disruption | No established breach of named entity | 24 |
+| 🟡 Unverified report / criminal claim | No established compromise | 151 |
+| 🔵 Precautionary shutdown / operational disruption | No established breach of named entity | 27 |
 
 ## Current Situation Snapshot
 
@@ -35,8 +35,8 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 
 | Cluster / Category | Root Incidents | Tracked Organisations | Primary Status | Key Drivers |
 |---|---:|---:|---|---|
-| Yotpo | 1 | 113 (60 confirmed incident/exposure) | Confirmed exposure | E-commerce reviews / loyalty |
-| Bazaarvoice | 1 | 5 (5 confirmed incident/exposure) | Confirmed exposure | E-commerce reviews |
+| Yotpo | 1 | 112 (61 confirmed incident/exposure) | Confirmed exposure | E-commerce reviews / loyalty |
+| Bazaarvoice | 1 | 6 (6 confirmed incident/exposure) | Confirmed exposure | E-commerce reviews |
 | Simpology | 1 | 1 (1 confirmed incident/exposure) | Confirmed exposure | Mortgage technology |
 | Moorup Technology | 1 | 1 (1 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Device trade-in |
 | Union Innovation Hub / ACTU | Not resolved | 6 (5 confirmed incident/exposure) | Confirmed incident; data scope unresolved | Union systems connector |
@@ -54,6 +54,8 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 
 ## Research journal
 
+**Post-video update — 22 December:** [Evidence and changes](updates/2026-12-22-post-video.md) · [Sanitised customer-notice evidence](evidence/2026-12-22-customer-notices.md). The published Episode 2 remains the earlier snapshot; later evidence is recorded separately.
+
 <!-- INSERT NEWER JOURNAL ENTRIES ABOVE THIS LINE -->
 
 | Date | Window | Highlights | Full briefing | Video |
@@ -62,6 +64,17 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 | 17 Dec 2026 | 1–17 Dec | Historical caption baseline | [17 December](updates/2026-12-17-baseline.md) | [Original](https://youtu.be/NLO-Do3DJrk) |
 
 ## 22 December 2026 — Reporting Window: 18–22 December 2026
+
+### Post-video evidence and developments
+
+- **Popcultcha:** customer-notice-supported exposure through Yotpo (names, emails, phone numbers); screenshot inspected, original email not authenticated.
+- **Beserk:** separate server incident, 16 December; public notice 17 December confirms customer-data leak. Remove provisional Yotpo attribution.
+- **JB Hi-Fi:** additional Bazaarvoice exposure disclosed 22 December; separate from historical Commercial/Education entry.
+- **State Trustees Victoria:** reported personal-data access; original notice and scope pending.
+- **Marine and Safety Tasmania:** reported precautionary public-service shutdown; no demonstrated data exposure.
+- **Tasmanian Treasury and Natural Resources and Environment:** verification upgrades to precautionary shutdowns (17 December, restored; no evidence of compromise reported).
+- **Australia Post:** missed 17 December injunction development added. **Kmart:** stronger source and data scope. **PetPost:** remains unverified.
+- **National Cabinet:** meeting held; reported ASD figures and attribution assessment in [post-video report](updates/2026-12-22-post-video.md).
 
 **Companion video:** [One Take No Brakes Episode 2 — 18–22 December Australia Cyber Report](https://youtu.be/7eCKjtHgMKA). Changes only; unchanged historical entries are not repeated.
 
@@ -76,13 +89,14 @@ The following names are newly logged or have material changes relative to the 17
 
 #### 1A — Newly logged confirmed exposure
 
-**Yotpo (31 brand labels; mixed primary and attributable secondary evidence):** ALEXANDRA; Archies Footwear; Beacon Lighting; Bed Threads; Bras N Things; Card.Gift; Dr. Dough Donuts; ELK the Label; endota; Feather & Noise; Go-To Skincare; GUESS Australia; Henne; I.AM.GIA; Kidstuff; Kmart Australia; Loop Australia; Macro Mike; Minimax; Mocka; Nourished Life; Orange Sherbet; Pablo & Rusty's; Princess Polly; Showpo; STRAND / Strandbags; Supplement Mart; The Future Collective Company; Tiger Mist; Tommee Tippee; ToniMay.
+**Yotpo (32 newly logged confirmed brand labels; includes post-video Popcultcha; mixed public and restricted customer-notice evidence):** ALEXANDRA; Archies Footwear; Beacon Lighting; Bed Threads; Bras N Things; Card.Gift; Dr. Dough Donuts; ELK the Label; endota; Feather & Noise; Go-To Skincare; GUESS Australia; Henne; I.AM.GIA; Kidstuff; Kmart Australia; Loop Australia; Macro Mike; Minimax; Mocka; Nourished Life; Orange Sherbet; Pablo & Rusty's; Popcultcha; Princess Polly; Showpo; STRAND / Strandbags; Supplement Mart; The Future Collective Company; Tiger Mist; Tommee Tippee; ToniMay.
 
 - **Banking, Finance & Insurance:** AMP Bank.
 - **Gaming & lottery (UK subsidiary):** Gatherwell.
 - **Hospitality:** San Churro.
 - **Legal:** Macpherson Kelley.
-- **Retail & Consumer Goods:** Baby Bunting; frank body; PHE International; Rolex Australia; The Memo.
+- **Retail & Consumer Goods:** Baby Bunting; Beserk (separate direct incident); frank body; JB Hi-Fi (Bazaarvoice); PHE International; Rolex Australia; The Memo.
+- **State government:** State Trustees Victoria (reported client notification; original notice pending).
 - **Technology / financial services:** Simpology.
 
 **Partnered Health:** five additional clinic confirmations in the 14 December outcome of an earlier incident: Champion Drive Medical Centre; Dromana Family Doctors; Joondalup City Medical Group; Kealba Family Practice; Rockingham City Family Practice. The total historical footprint is 22 clinics. Not five new attacks.
@@ -138,7 +152,7 @@ Bureau of Meteorology and Australian Services Union remain unresolved; no materi
 **Not confirmed victims.** Source-linked reports still require stronger entity-specific evidence. Source-pending collection leads have no retained organisation-specific public reference and should not be described as substantiated incident reports.
 
 - **Source-linked leads:** Aje; AS Colour; Bikebug; Bulk Nutrients; EP World / Ena Pelly; Mingle; Mountain Bike Direct; OtterBox; OZtrail; Petal & Pup; PetPost; Speedo Australia; Spell; Sportsgirl; Sussan; Suzanne Grae.
-- **Source-pending collection leads:** Aje Athletica; AMF Magnetics; Beautyheaven; Beginning Boutique; Beserk; Canningvale; Commonry; Creswick Woollen Mills; DB Cosmetics; Early Settler; Eckersley's Art & Craft; Hairhouse Warehouse; Mizuno Australia; Nudie Jeans; Nutra Naturals; OmniHyper; Pablo & Co.; Popcultcha; Price Attack; SEA LIFE Sydney Aquarium; Surf Dive 'n Ski.
+- **Source-pending collection leads:** Aje Athletica; AMF Magnetics; Beautyheaven; Beginning Boutique; Canningvale; Commonry; Creswick Woollen Mills; DB Cosmetics; Early Settler; Eckersley's Art & Craft; Hairhouse Warehouse; Mizuno Australia; Nudie Jeans; Nutra Naturals; OmniHyper; Pablo & Co.; Price Attack; SEA LIFE Sydney Aquarium; Surf Dive 'n Ski.
 - **Australian exposure scope unresolved:** IKEA Australia; marlies dekkers; Naturo Pet Foods; Patagonia.
 - **Riot Art & Craft:** first-hand recipient reports a 21 December Yotpo notification; original email not independently authenticated. No private link or personal data published.
 
