@@ -59,52 +59,87 @@ Computed from the linked CSV records, not external tracker totals. Root counts b
 - [AMP Bank](https://www.amp.com.au/amp/online-services/security-alerts) / Simpology: mortgage information exposed. Golf Australia disconnected licensed third-party integrations; clubs' disruption is not a club breach.
 - Officeworks and Origin have distinct incident rows. NTEU, Hearing Australia and Medmate have acknowledged incidents with unresolved information scope. The Memo and Minimax have been added; IKEA Australia remains unverified for local exposure.
 
-| Category | Selected additions |
-|---|---|
-| Confirmed exposure | AMP Bank / Simpology; Baby Bunting; The Memo; Minimax; GUESS Australia; five Partnered Health practices confirmed in December (earlier root) |
-| Confirmed incident; scope unresolved | Dicker Data; Home Affairs; Golf Australia; Moorup Technology; Klevo; Isentia; Redcat; Industrie |
-| Material updates | Origin portal; Officeworks two suppliers; NSW Police; Legal Aid NSW; Hearing Australia; Medmate; NTEU |
-| Watch | Unverified Australian scope and notification leads; preserve primary notices; no named Redcat clients without evidence |
+### Full changes-only organisation index — 22 December
 
-<details><summary>View newly tracked Yotpo downstream organisations (18–22 Dec review)</summary>
+The following names are newly logged or have material changes relative to the 17 December episode, including missed earlier December disclosures. This is a reporting delta, not a count of new attacks. Unchanged records remain in the baseline and live register. Evidence categories below reflect the current register; inclusion of a lead is not a finding of compromise.
 
-- ALEXANDRA — Confirmed exposure (primary_notice)
-- Minimax — Confirmed exposure (primary_notice)
-- Dr. Dough Donuts — Confirmed exposure (primary_notice)
-- Tiger Mist — Confirmed exposure (primary_notice)
-- I.AM.GIA — Confirmed exposure (primary_notice)
-- Henne — Confirmed exposure (primary_notice)
-- GUESS Australia — Confirmed exposure (primary_notice)
-- Loop Australia — Confirmed exposure (primary_notice)
-- Orange Sherbet — Confirmed exposure (primary_notice)
-- endota — Confirmed exposure (primary_notice)
-- Supplement Mart — Confirmed exposure (primary_notice)
-- Tommee Tippee — Confirmed exposure (primary_notice)
-- Industrie — Confirmed incident; data scope unresolved (primary_notice)
-- Kmart Australia — Confirmed exposure (media_quoting_customer_notice)
-- Bed Threads — Confirmed exposure (media_secondary)
-- Bras N Things — Confirmed exposure (media_secondary)
-- ELK the Label — Confirmed exposure (media_secondary)
-- Kidstuff — Confirmed exposure (media_secondary)
-- STRAND / Strandbags — Confirmed exposure (media_secondary)
-- Mocka — Confirmed exposure (media_secondary)
-- Nourished Life — Confirmed exposure (media_secondary)
-- The Future Collective Company — Confirmed exposure (media_secondary)
-- Flora & Fauna — Confirmed incident; data scope unresolved (media_secondary)
-- Card.Gift — Confirmed exposure (media_secondary)
-- Feather & Noise — Confirmed exposure (media_secondary)
-- Princess Polly — Confirmed exposure (media_secondary)
-- Showpo — Confirmed exposure (media_secondary)
-- ToniMay — Confirmed exposure (media_secondary)
-- Go-To Skincare — Confirmed exposure (media_secondary)
-- Archies Footwear — Confirmed exposure (media_secondary)
-- Beacon Lighting — Confirmed exposure (media_secondary)
-- Macro Mike — Confirmed exposure (media_secondary)
-- Pablo & Rusty's — Confirmed exposure (media_quoting_customer_notice)
+#### 1A — Newly logged confirmed exposure
 
-Unverified leads are separated in the full briefing. These are newly logged names, not necessarily new attack dates.
+**Yotpo (31 brand labels; mixed primary and attributable secondary evidence):** ALEXANDRA; Archies Footwear; Beacon Lighting; Bed Threads; Bras N Things; Card.Gift; Dr. Dough Donuts; ELK the Label; endota; Feather & Noise; Go-To Skincare; GUESS Australia; Henne; I.AM.GIA; Kidstuff; Kmart Australia; Loop Australia; Macro Mike; Minimax; Mocka; Nourished Life; Orange Sherbet; Pablo & Rusty's; Princess Polly; Showpo; STRAND / Strandbags; Supplement Mart; The Future Collective Company; Tiger Mist; Tommee Tippee; ToniMay.
+
+- **Banking, Finance & Insurance:** AMP Bank.
+- **Gaming & lottery (UK subsidiary):** Gatherwell.
+- **Hospitality:** San Churro.
+- **Legal:** Macpherson Kelley.
+- **Retail & Consumer Goods:** Baby Bunting; frank body; PHE International; Rolex Australia; The Memo.
+- **Technology / financial services:** Simpology.
+
+**Partnered Health:** five additional clinic confirmations in the 14 December outcome of an earlier incident: Champion Drive Medical Centre; Dromana Family Doctors; Joondalup City Medical Group; Kealba Family Practice; Rockingham City Family Practice. The total historical footprint is 22 clinics. Not five new attacks.
+
+<details><summary>Earlier 17 clinics — historical context only</summary>
+
+Blackburn Road Medical Centre; Broadway General Practice; Bundall Medical Centre; Cardiff Medical Centre & Skin Cancer Clinic; Castle Hill Family Doctors; Chancellor Park Family Medical Practice; Dural Medical Centre; Indooroopilly General Practice; Mornington Family Doctors; Noosaville Seven Day Medical Centre; North Canberra Family Practice; Park Beach Family Practice; Park Orchards Family Practice; Sans Souci Medical Practice; Templestowe District Medical Centre; Wentworth Avenue Family Practice; Wyong Family Practice.
 
 </details>
+
+Frank body confirms supplier exposure but its originating notice does not identify Yotpo. Rolex Australia is associated with its parent's systems; local scope is unquantified. Gatherwell is a UK subsidiary, not evidence of Australian customer exposure.
+
+#### 1B — Newly logged confirmed incidents, data scope unresolved or denied
+
+- **Aged care:** Chung Wah Community Care.
+- **Banking, Finance & Insurance:** Fair Go Finance; Nimble.
+- **Federal government:** Department of Home Affairs.
+- **Financial technology:** Klevo Group / Fly Wallet.
+- **Gaming & lottery:** Jumbo Interactive.
+- **Hospitality technology:** Redcat.
+- **Local government:** Sunshine Coast Council.
+- **Media intelligence:** Isentia.
+- **Retail & Consumer Goods:** ALDI Australia; Flora & Fauna; Industrie; Wild Secrets; Wild Secrets Lingerie.
+- **Retail technology:** Moorup Technology.
+- **Sport & recreation:** Golf Australia.
+- **Technology:** Dicker Data.
+- **Union technology:** Union Innovation Hub / ACTU.
+
+ALDI reports customer data unaffected. Sunshine Coast Council reports internal file access, with no personal or sensitive information compromised. Dicker Data: 57 tenancies managed by 48 partners targeted, several accessed; persistence risk, not established persistence across all tenants. Redcat's unnamed clients are not inferred victims. PHE group exposure is confirmed, but Wild Secrets brand-specific scope is unresolved. The Union Innovation Hub relationship is reported; it does not establish compromise of the iMIS product or database.
+
+#### 2 — Previously named organisations: changes and material corrections
+
+| Organisation(s) | Change |
+|---|---|
+| Origin Energy | Separate customer portal incident, unrelated to 1Bill or July incident. |
+| Officeworks | Separate Moorup Technology and Bazaarvoice incidents; customer exposure qualified. |
+| David Jones | Separate direct and Yotpo incidents; missed incident-level distinction. |
+| 4WD Supacentre; Hello Molly | Additional reported Yotpo relationships; Hello Molly's additional notice not independently authenticated. |
+| Billini; Kantoko | Confirmation upgrades. |
+| NTEU; Medmate; Hearing Australia | Incident acknowledgement or supplier confirmation; data scope unresolved. |
+| Legal Aid NSW; NSW Police Force | Confirmation and scope developments. |
+| Queensland Department of Justice | Information relating to 199 victims of crime. |
+| Woolworths Group | Recovery reporting expects online shopping unavailable into early 2027. |
+| University of Sydney | Correct December 2026 server incident classification; distinct from December 2025 code-repository breach. |
+| Billabong; Quiksilver; TEAMM8; Bonds | Stronger notification evidence; not independent new attacks. |
+| Pushys; Muscle Nation | Potential legacy exposure and reported vendor offboarding, respectively. |
+| CPSU; MEAA; Professionals Australia; ANMF WA; NTEU | Newly identified common provider context; not newly disclosed attacks on each union. |
+
+Bureau of Meteorology and Australian Services Union remain unresolved; no material status upgrade is asserted and they are not part of the changes-only song. Earlier incident context (Kinatico / Cited, Coles / Liquorland, Quest / RMS, ACT Government / Bookeasy) remains in the full briefing; do not treat historical incidents as new December compromises.
+
+#### 3A — New reports requiring verification
+
+**Not confirmed victims.** Source-linked reports still require stronger entity-specific evidence. Source-pending collection leads have no retained organisation-specific public reference and should not be described as substantiated incident reports.
+
+- **Source-linked leads:** Aje; AS Colour; Bikebug; Bulk Nutrients; EP World / Ena Pelly; Mingle; Mountain Bike Direct; OtterBox; OZtrail; Petal & Pup; PetPost; Speedo Australia; Spell; Sportsgirl; Sussan; Suzanne Grae.
+- **Source-pending collection leads:** Aje Athletica; AMF Magnetics; Beautyheaven; Beginning Boutique; Beserk; Canningvale; Commonry; Creswick Woollen Mills; DB Cosmetics; Early Settler; Eckersley's Art & Craft; Hairhouse Warehouse; Mizuno Australia; Nudie Jeans; Nutra Naturals; OmniHyper; Pablo & Co.; Popcultcha; Price Attack; SEA LIFE Sydney Aquarium; Surf Dive 'n Ski.
+- **Australian exposure scope unresolved:** IKEA Australia; marlies dekkers; Naturo Pet Foods; Patagonia.
+- **Riot Art & Craft:** first-hand recipient reports a 21 December Yotpo notification; original email not independently authenticated. No private link or personal data published.
+
+#### 3B — Newly identified unconfirmed criminal claims
+
+R&F Property Australia — reported INC Ransom allegation; not independently confirmed. Excluded from confirmed counts.
+
+#### 3C — Reported operational disruption / precautionary shutdowns
+
+**Golf Australia / GA CONNECT:** Bexley Golf Club; Cabramatta Golf Club; Castle Hill Country Club; Keperra Country Golf Club; Scone Golf Club; Thurgoona Country Club Resort; Yering Meadows Golf Club. No individual club breach established; Keperra's specific notice remains outstanding.
+
+**Other reported defensive or operational impacts:** ACT Policing / Australian Federal Police; City of Tea Tree Gully; CPSU/CSA Western Australia; Energex; Ergon Energy Network; Ergon Energy Retail; Gympie Regional Council; Royal Australian College of General Practitioners; Tasmania Parks and Wildlife Service; Tasmanian Department of Natural Resources and Environment; Tasmanian Department of Treasury and Finance; Water Corporation WA. Several individual reports remain unverified; consult the live register for status. No established breach of these entities.
 
 **Read the full 22 December briefing → [updates/2026-12-22.md](updates/2026-12-22.md)**
 
@@ -112,26 +147,37 @@ Unverified leads are separated in the full briefing. These are newly logged name
 
 Reconstructed directly from the corrected 17 December briefing captions, with abbreviations expanded and spelling normalised. This preserves point-in-time historical coverage as at 17 December; later updates appear in the current register and 22 December briefing. Nala, Crop Shop Boutique, Oboz and certain group operating brands were historical mentions, not independently verified data breaches.
 
-<details><summary>View 17 December baseline by sector</summary>
+### Full historical organisation list — 17 December
 
-- **Retail & Consumer Goods:** Woolworths Group; Everyday Rewards; Endeavour Group; Dan Murphy's; Bunnings; Wesfarmers; Officeworks; Sparky Direct; 4WD Supacentre; Adventure Kings; DoorDash Australia; Boost Juice; Retail Zoo; Designer Appliances; JB Hi-Fi Commercial/Education; Billabong; Quiksilver; Rip Curl; Roxy; Volcom; KMD Brands; Kathmandu; Oboz; LSKD; Muscle Nation; Bonds; Bondi Sands; MXstore; Pushys; Quad Lock; Antler Australia; Maytronics Australia; David Jones; McPherson's; Miele Australia; Meshki; Purebaby; Kikki.K; Alpha-H; DECIEM / The Abnormal Beauty Company / The Ordinary; Nala; Bydee; Decjuba; Hello Molly; Huxbaby; Mode Mischief; Selfie Leslie; Crop Shop Boutique; Sheet Society; Scanlan Theodore; P.E Nation; Universal Store Holdings; Sportscraft; TEAMM8; SABA; JAG; Simone Pérèle; Mr Vitamins; Independence Australia
-- **Third-Party Suppliers:** accesso; Bazaarvoice; Campaign Monitor; Funraisin / Made With Ed; InfoDynamics; Triple Whale; Turnitin; Yotpo
-- **Healthcare & Aged Care:** 4Cyte Pathology; Albury Wodonga Health; Austin Health; Bendigo Health; Cabrini Health; Estia Health; ForHealth Group; Latrobe Community Health Service; Mind Australia; Monash IVF Group; Regis Healthcare; St Vincent's Hospital Melbourne; SwanCare; Workforce Health Assessors
-- **Banking, Finance & Insurance:** Australian Finance Group; BrokerEngine; NAB; nib; nib Travel; PetSure; Regional Australia Bank; Summerland Bank; World Nomads
-- **Travel, Aviation & Entertainment:** Alliance Aviation Services; Alliance Airlines; Virgin Australia; Crown Resorts; TFE Hotels; Merlin Entertainments; Village Roadshow Theme Parks; Australian Outback Spectacular; Paradise Country; SEA LIFE Melbourne Aquarium; Sea World; Warner Bros. Movie World; Wet'n'Wild Gold Coast
-- **Energy:** 1Bill; Energy Queensland; Origin Energy; Yurika Metering
-- **Technology & Logistics:** Australia Post; Latitude.sh; Megaport
-- **Government (Federal, State, Local & Law Enforcement):** Australian Charities and Not-for-profits Commission; Federal Attorney-General's Department; Tasmanian Government; Berri Barmera Council; North Sydney Council; Corrective Services NSW; NSW Police Force; Legal Aid Commission of Tasmania; Legal Aid Queensland; Legal Aid NSW
-- **Queensland Government Entities:** Courts and Tribunal Services; Forensic Science Queensland; Maritime Safety Queensland; Office of Liquor and Gaming Regulation; Office of the Public Guardian; Queensland Department of Housing and Public Works; Queensland Department of Justice; Queensland Department of Transport and Main Roads; Queensland Parliamentary Service; Queensland Rural and Industry Development Authority
-- **Education:** James Cook University; James Cook University Singapore; Murdoch University; TAFE NSW; TAFE Queensland; University of Sydney
-- **Unions:** ANMF; CPSU; MEAA; Professionals Australia
-- **Charities:** Black Dog Institute; Children's Cancer Institute; MS Plus
+**Retail & Consumer Goods:** 4WD Supacentre; Adventure Kings; Alpha-H; Antler Australia; Billabong; Bondi Sands; Bonds; Boost Juice; Bunnings; Bydee; Crop Shop Boutique; Dan Murphy's; David Jones; DECIEM / The Abnormal Beauty Company / The Ordinary; Decjuba; Designer Appliances; DoorDash Australia; Endeavour Group; Everyday Rewards; Hello Molly; Huxbaby; Independence Australia; JAG; JB Hi-Fi Commercial/Education; Kathmandu; Kikki.K; KMD Brands; LSKD; Maytronics Australia; McPherson's; Meshki; Miele Australia; Mode Mischief; Mr Vitamins; Muscle Nation; MXstore; Nala; Oboz; Officeworks; P.E Nation; Purebaby; Pushys; Quad Lock; Quiksilver; Retail Zoo; Rip Curl; Roxy; SABA; Scanlan Theodore; Selfie Leslie; Sheet Society; Simone Pérèle; Sparky Direct; Sportscraft; TEAMM8; Universal Store Holdings; Volcom; Wesfarmers; Woolworths Group.
 
-- **Operationally affected or targeted:** ANZ; BIG W; Blue Card Services; BWS; Chemist Warehouse; HealthyLife; Inghams Group; MILKRUN; Powerlink; QCase; Queensland Homelessness Information Platform; Queensland public schools; Surf Life Saving Australia.
-- **Requiring verification:** see historical briefing.
-- **Unconfirmed criminal allegations:** segregated in historical briefing; not confirmed victims.
+**Third-Party Suppliers:** accesso; Bazaarvoice; Campaign Monitor; Funraisin / Made With Ed; InfoDynamics; Triple Whale; Turnitin; Yotpo.
 
-</details>
+**Healthcare & Aged Care:** 4Cyte Pathology; Albury Wodonga Health; Austin Health; Bendigo Health; Cabrini Health; Estia Health; ForHealth Group; Latrobe Community Health Service; Mind Australia; Monash IVF Group; Regis Healthcare; St Vincent's Hospital Melbourne; SwanCare; Workforce Health Assessors.
+
+**Banking, Finance & Insurance:** Australian Finance Group; BrokerEngine; NAB; nib; nib Travel; PetSure; Regional Australia Bank; Summerland Bank; World Nomads.
+
+**Travel, Aviation & Entertainment:** Alliance Airlines; Alliance Aviation Services; Australian Outback Spectacular; Crown Resorts; Merlin Entertainments; Paradise Country; SEA LIFE Melbourne Aquarium; Sea World; TFE Hotels; Village Roadshow Theme Parks; Virgin Australia; Warner Bros. Movie World; Wet'n'Wild Gold Coast.
+
+**Energy:** 1Bill; Energy Queensland; Origin Energy; Yurika Metering.
+
+**Technology & Logistics:** Australia Post; Latitude.sh; Megaport.
+
+**Government (Federal, State, Local & Law Enforcement):** Australian Charities and Not-for-profits Commission; Berri Barmera Council; Corrective Services NSW; Federal Attorney-General's Department; Legal Aid Commission of Tasmania; Legal Aid NSW; Legal Aid Queensland; North Sydney Council; NSW Police Force; Tasmanian Government.
+
+**Queensland Government Entities:** Courts and Tribunal Services; Forensic Science Queensland; Maritime Safety Queensland; Office of Liquor and Gaming Regulation; Office of the Public Guardian; Queensland Department of Housing and Public Works; Queensland Department of Justice; Queensland Department of Transport and Main Roads; Queensland Parliamentary Service; Queensland Rural and Industry Development Authority.
+
+**Education:** James Cook University; James Cook University Singapore; Murdoch University; TAFE NSW; TAFE Queensland; University of Sydney.
+
+**Unions:** ANMF; CPSU; MEAA; Professionals Australia.
+
+**Charities:** Black Dog Institute; Children's Cancer Institute; MS Plus.
+
+**Operationally Affected or Targeted (as at 17 Dec):** ANZ; BIG W; Blue Card Services; BWS; Chemist Warehouse; HealthyLife; Inghams Group; MILKRUN; Powerlink; QCase; Queensland Homelessness Information Platform; Queensland public schools; Surf Life Saving Australia.
+
+**Requiring Verification (as at 17 Dec):** Australian Services Union; Billini; Inglewood Coffee Roasters; Kantoko; Medmate; National Tertiary Education Union; The Good Guys Commercial; Unison Label.
+
+**Unconfirmed Criminal Claims (as at 17 Dec):** Amana Living; Arnold Thomas & Becker; Bureau of Meteorology; Cooper Grace Ward; Everlight Radiology; Hearing Australia; H.J. Langdon & Co / Langdon Ingredients; Macquarie University Hospital; Metro Finance; Repco / GPC Asia Pacific; Velocity Trade; Warrigal.
 
 **Read the full immutable 17 December baseline → [updates/2026-12-17-baseline.md](updates/2026-12-17-baseline.md)**
 
@@ -141,7 +187,7 @@ Submit a sourced correction or request for right of reply using the [correction 
 
 ## How to Cite
 
-Winter, H. V. / Perspective. *Australian Cyber Incidents Research — December 2026*. https://github.com/summerheidi/AU-cyber-dec-2026 (accessed 22 December 2026; cite the relevant commit or dated briefing for reproducibility).
+Summer\_\_Heidi. *Australian Cyber Incidents Research — December 2026*. https://github.com/summerheidi/AU-cyber-dec-2026 (accessed 22 December 2026; cite the relevant commit or dated briefing for reproducibility).
 
 ## Licence
 
