@@ -1,0 +1,42 @@
+name: Correction or right of reply
+description: Submit a sourced factual correction or request for right of reply.
+title: "[Correction]: "
+body:
+  - type: markdown
+    attributes:
+      value: Please use public evidence only. Do not upload customer emails, personal information or leaked records.
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation name
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Record reference (entity_name in data/register.csv)
+    validations:
+      required: true
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Type of request
+      options:
+        - Status update
+        - Factual correction
+        - Right of reply
+        - Broken link
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details of requested change
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary supporting URL
+    validations:
+      required: true

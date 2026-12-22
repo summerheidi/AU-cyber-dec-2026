@@ -1,0 +1,10 @@
+internal/
+*.eml
+*.msg
+*.png
+*.jpg
+*.jpeg
+*.webp
+.DS_Store
+__pycache__/
+*.pyc
