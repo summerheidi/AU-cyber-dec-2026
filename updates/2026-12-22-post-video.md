@@ -25,7 +25,9 @@
 
 Meeting took place on 22 December. ASD's director-general reported 1,089 incident reports during 1 July–21 December 2026, compared with 639 in the equivalent 2025 interval (approximately 70% increase). ASD assessed the recent activity predominantly as offshore criminal rather than a deliberate nation-state campaign targeting Australia. National attribution is an assessment, not proof of the actor behind each incident. Supply availability was reported as improving with gaps persisting. [Guardian reporting](https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns).
 
-## Reconciliation
+## Reconciliation (historical snapshot)
+
+See [afternoon reconciliation](2026-12-22-afternoon.md) for current status totals.
 
 - 328 entity–incident rows; 111 exposure rows, 39 acknowledged incidents with unresolved or denied data exposure, 151 unverified reports/claims, 27 operational/precautionary records. Not a breach count.
 - Yotpo: 112 tracked downstream labels, 61 with confirmed incident/exposure classifications. Beserk removed; Popcultcha upgraded. Bazaarvoice: 6 linked labels after JB Hi-Fi addition.
