@@ -1,5 +1,10 @@
 # Change log
 
+## 2026-12-22 — Afternoon source reconciliation
+
+- Reviewed twenty existing records and added one Bunnings observation (same root cause). Updated accesso cluster, source catalogue, README counts and [afternoon delta](updates/2026-12-22-afternoon.md).
+- Preserved earlier reporting snapshots and restricted customer-notice evidence. No new Redcat client attribution or PetPost upgrade.
+
 ## 2026-12-22 — Post-video evidence and source refresh
 
 - Added sanitised evidence notes for two restricted customer-notice screenshots, with file hashes; originals not published. Popcultcha upgraded; Beserk upgraded and removed from Yotpo cluster.
