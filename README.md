@@ -3,13 +3,71 @@
 > [!IMPORTANT]
 > **Repository:** summerheidi/AU-cyber-dec-2026  
 > **Scope:** Publicly disclosed cyber incidents, third-party supply-chain exposures and defensive operational disruptions affecting Australian organisations in December 2026, including explicitly labelled earlier material developments.  
-> **Last updated:** 22 December 2026 (AEDT), afternoon source reconciliation. Original morning reporting snapshot retained in episode and dated briefing; see the [post-video delta](updates/2026-12-22-post-video.md).  
-> **National posture:** CI-ISAC raised its community threat level from Elevated to High on 18 December. National Cabinet met on 22 December; ASD reported 1,089 incident reports for 1 July–21 December 2026 versus 639 over the same 2025 period ([report](https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns)). These are reports to ASD, not this register's incident count.
+> **Latest reporting snapshot:** 25 December 2026 (AEDT); publication date: 26 December 2026 (AEDT).  
 
 > [!WARNING]
 > Independent OSINT compilation of organisation notices, ASX filings, government statements and attributable media reporting. Inclusion is not a finding of fault or wrongdoing. **Confirmed incidents do not establish confirmed data theft; precautionary shutdowns are not confirmed breaches.** This initial public register includes historical and unverified research leads, explicitly marked. Many historical records still await individual primary-source linkage. Do not use the number of rows as a breach count.
 
 [Live register](data/register.csv) · [Supplier register](data/suppliers.csv) · [Source catalogue](data/sources.csv) · [Methodology](METHODOLOGY.md) · [Change log](CHANGELOG.md)
+
+## 25 December 2026 — Christmas Day intelligence update
+
+*Reporting cutoff: 25 December 2026, 23:59:59 AEDT. Baseline: 22 December 2026, 18:30:28 AEDT. Publication date: 26 December 2026 (AEDT).*
+
+The Christmas-period reporting points to continued risk from third-party service providers, targeted social engineering and online payment infrastructure. Reported exposure includes health, financial and identity information as well as contact data. Defensive service interruptions must be distinguished from compromise: neither an outage nor a provider relationship establishes a breach of every downstream organisation.
+
+### Register snapshot — 25 December 2026
+
+| Classification | 22 December snapshot | 25 December snapshot |
+|---|---:|---:|
+| Confirmed data exposure | 127 | 144 |
+| Confirmed incident — data unresolved | 41 | 47 |
+| Confirmed incident — no exposure | 1 | 1 |
+| Unverified reports | 122 | 119 |
+| Unverified criminal claims | 11 | 11 |
+| Precautionary shutdowns | 27 | 27 |
+| **Total organisation–incident records** | **329** | **349** |
+| Supplier clusters | 16 | 18 |
+| Source catalogue entries | 114 | 136 |
+
+The difference includes historical backfill and reclassifications as well as newly disclosed incidents. Twenty records were added, not necessarily twenty new incidents. The increase of 17 confirmed-exposure records comprises five existing records reclassified and 12 added records, three of which were first disclosed on 22 December. These counts are rows, not unique incidents or affected people; related organisation records may represent the same event.
+
+### Material developments and new disclosures (23–25 December)
+
+- **University of Queensland:** updates on 23 and 24 December confirmed extraction of **14,861 records** following IT-support impersonation. One staff account was affected; the university has not established the personal-information fields or number of individuals involved. [University statement](https://about.uq.edu.au/safety-and-security/incident-response)
+- **MatchWorks:** the provider confirmed that files containing client information were downloaded. Approximately **25,000 clients were contacted**; information varied by client and may include sensitive health, disability and Centrelink-related information. [Provider notice](https://www.matchworks.com.au/news/data-breach-december-2026/) · [ABC reporting](https://www.abc.net.au/news/2026-12-24/matchworks-data-cyber-attack-centrelink-medical-information/107535870)
+- **Supré:** **32,462 potentially affected customers** were notified on 24 December following reported checkout compromise between 10 November and 24 December. This is not a count of confirmed fraud. [24 December reporting](https://7news.com.au/news/cyber-attack/more-than-30000-supr-customers-caught-up-in-card-skimming-cyberattack-c-23339727)
+- **Electrolux:** malicious checkout code was reported on five Australian storefronts using a shared platform; payment gateways were disabled. Successful theft of customer information was not established by the cutoff evidence. [25 December ABC report](https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006)
+- **MiClub:** a second incident on 23 December led to services being taken offline. The provider reported partial restoration on 24 December with some communication and payment functions restricted. Scope of its stored data remains under investigation. [Dated provider communication relayed by Portsea](https://portseagolf.com.au/member-miclub-outage-update/)
+- **Everlight Radiology:** Queensland reported a combined **15 patients** across Sunshine Coast and Gold Coast hospital services. ACT reporting confirms access to personal and clinical information associated with imaging patients from 2019–2025, without an established ACT population. [Queensland response](https://www.cdsb.qld.gov.au/news/cyber-response) · [Canberra Health Services](https://www.canberrahealthservices.act.gov.au/about-us/media-centre/news/news-items/2026/december/everlight-radiology-cyber-security-incident)
+- **Queensland Health:** the dated 23 December update identified **29,267 staff records** in Learning On-Line and fewer than 20 staff affected through an infrastructure advisory provider. The 24 December OpTML update reported that the affected HHS found no breach meeting the statutory notification threshold after reviewing forensic findings. This does not establish that all technical access was ruled out. [Government response](https://www.cdsb.qld.gov.au/news/cyber-response)
+- **Queensland Justice:** the 24 December update described more than 11,000 documents accessed, with court material spanning 100 days. Earlier ABC reporting on 18 December attributed more than 11,600 affected files and information relating to 199 victims of crime to the Attorney-General. These figures describe different dated assessments of the same social-engineering incident; they are not additive. [Department statement](https://www.justice.qld.gov.au/about-us/privacy/cyber-security-incident) · [ABC](https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980)
+- **State Trustees Victoria:** attributed reporting describes limited bank information in a small subset of cases, with notification and credit monitoring. The precise affected population is undisclosed. [23 December reporting](https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis)
+- **SW Accountants & Advisors and Praemium (Powerwrap):** the former disclosed a compromised staff account and some tax-file-number involvement; the latter reported unauthorised access to a secondary hosted environment, with certain customer information potentially involved and no evidence of access to client funds. [SW notice](https://www.sw-au.com/insights/firm-news-insights/sw-responds-to-cyber-incident/) · [Praemium filing](https://announcements.asx.com.au/asxpdf/20261224/pdf/07874wzcxy61sx.pdf)
+- **Australia Post:** the 23 December court order continued the earlier injunction. It is a response development, not a new incident. [Sealed order](https://auspost.com.au/content/dam/auspost/documents/service-updates/sealed-orders-23-december-2026.pdf)
+
+### Baseline-day disclosures and historical corrections
+
+- **Dicker Data:** the 22 December ASX filing states that 57 tenancies belonging to 48 partners and their end customers were accessed. The provider's separately reported 62 targeted tenancies across 53 partners is a different measure. [ASX](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf) · [Trade reporting](https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/)
+- **nib / GU Health:** one 22 December filing disclosed two unrelated incidents involving approximately 60,000 nib policyholders and fewer than 50 GU Health policyholders. The earlier nib Travel/World Nomads exposure is one separate incident across two organisation labels. [ASX](https://announcements.asx.com.au/asxpdf/20261222/pdf/0784rt1hgtltdr.pdf) · [World Nomads reporting](https://www.cyberdaily.au/security/14592-nib-confirms-world-nomads-cyber-incident-service-taken-offline)
+- **MAPLE:** the 22 December Queensland Health disclosure identified preliminary figures of 28,965 individuals and 6,841 businesses affected by a third-party licensing-platform incident. These are different units. [Queensland Health](https://www.health.qld.gov.au/newsroom/doh-media-releases/queensland-health-media-statement)
+- **Golf Australia:** the 22 December statement identified 4,405 golfers across 38 clubs and facilities. This is the first MiClub-related event group, distinct from the 23 December second incident. Club disruptions do not establish separate club breaches. [Golf Australia statement relayed by Portsea](https://portseagolf.com.au/member-miclub-outage-update/)
+- **Woolworths:** the 4 December customer database incident and separate 8 December operational incident are now distinguished. Approximately 14 million describes database size, not the affected population. [4 December filing](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/3163316.pdf) · [14 December filing](https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/14-12-16-ASX-Announcement.pdf)
+
+### Confidence and limitations
+
+This is a scoped changes-only update, not a comprehensive national incident count. Register rows represent organisation–incident records and can describe the same underlying event. The register also preserves unresolved allegations separately from confirmed facts. Held or conditional changes, including Regis scope, Officeworks/Fujifilm, ATO and Priceline, are not adopted in this update. Petbarn and WEHI rest on single attributed reporting, remain lower-confidence entries in the register and are omitted from executive highlights. Later Boxing Day developments are reserved for the next update. Source dates and retrieval dates differ; raw captures of rolling pages are unavailable. Reviewer 2’s outstanding 29 assessments were not received. The final independent review found no remaining material objection to the frozen v3 register patch and accepted the executive text subject to the amendments now incorporated. Structural validation does not certify every factual claim.
+
+---
+
+## Earlier reporting — 22 December 2026 snapshot and 17 December baseline
+
+> [!NOTE]
+> The historical reporting below is preserved as it appeared in the 22 December snapshot, including its status and supplier tables. References to current conditions or the linked CSV within that historical text describe that earlier snapshot, not the 25 December register. The Christmas Day update above records later evidence and corrections.
+
+> [!IMPORTANT]
+> **Last updated:** 22 December 2026 (AEDT), afternoon source reconciliation. Original morning reporting snapshot retained in episode and dated briefing; see the [post-video delta](updates/2026-12-22-post-video.md).  
+> **National posture:** CI-ISAC raised its community threat level from Elevated to High on 18 December. National Cabinet met on 22 December; ASD reported 1,089 incident reports for 1 July–21 December 2026 versus 639 over the same 2025 period ([report](https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns)). These are reports to ASD, not this register's incident count.
 
 ## One Take No Brakes — video reports
 
